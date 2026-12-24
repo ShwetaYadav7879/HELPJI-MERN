@@ -60,8 +60,6 @@ npm run build
 
 ---
 
-## 🎓 College Presentation Deliverables
 
-- **PowerPoint File (.pptx)**: [`presentation/HelpJi_MCA_Major_Project.pptx`](./presentation/HelpJi_MCA_Major_Project.pptx)
-- **Interactive Web Slides**: Open [`presentation/index.html`](./presentation/index.html) in any browser (Press **`F`** for fullscreen).
-- **Deployment & Cloud Setup Guide**: [`docs/CLOUD_DEPLOYMENT_GUIDE.md`](./docs/CLOUD_DEPLOYMENT_GUIDE.md)
+
+
