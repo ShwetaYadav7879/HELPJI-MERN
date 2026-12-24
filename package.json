@@ -1,0 +1,20 @@
+{
+  "name": "helpji-workspace",
+  "version": "1.0.0",
+  "description": "HelpJi Local Help Platform",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev:all",
+    "dev:frontend": "npm run dev --prefix frontened",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:all": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "npm run build --prefix frontened",
+    "lint": "npm run lint --prefix frontened",
+    "test:backend": "npm run test --prefix backend",
+    "start": "npm run dev:all",
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontened"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
