@@ -1,7 +1,7 @@
 # Helpजी — Hyperlocal Micro-Task & On-Demand Help Platform
 
-> **MCA Major Project (2025–2026)**  
-> **Presented By:** Bipin Kumar Pal  
+> **MCA MINI Project (2026–2027)**  
+> **Presented By:** Shweta Yadav 
 > **Core Concept:** Connecting local neighborhood needs with nearby verified helpers for small, fast, everyday tasks.
 
 ---
